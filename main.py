@@ -109,6 +109,7 @@ def main() -> None:
     cases = numbers[pos]
     pos += 1
     answers = []
+    assert cases >= 1
     for _ in range(cases):
         count, cap = numbers[pos], numbers[pos + 1]
         pos += 2
